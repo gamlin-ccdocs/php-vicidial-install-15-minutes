@@ -1,0 +1,31 @@
+{
+    "name": "vicistack/vicidial-install-15-minutes",
+    "description": "Install VICIdial in 15 Minutes: The Fastest Path From Zero to Working Dialer",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "vicidial",
+        "asterisk",
+        "call-center",
+        "voip",
+        "predictive-dialer",
+        "vicidial",
+        "install",
+        "minutes"
+    ],
+    "homepage": "https://vicistack.com/blog/vicidial-install-15-minutes/",
+    "authors": [
+        {
+            "name": "ViciStack",
+            "homepage": "https://vicistack.com"
+        }
+    ],
+    "require": {
+        "php": ">=7.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "ViciStack\\VicidialInstall15Minutes\\": "src/"
+        }
+    }
+}
